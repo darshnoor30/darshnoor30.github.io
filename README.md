@@ -4,10 +4,15 @@ Personal GitHub Pages portfolio highlighting practical security engineering work
 
 ## Featured projects
 
-- **SentinelScan** — React and FastAPI phishing URL detection platform with 31 engineered features, ML classification, explainable risk scoring, threat intelligence, 18 deterministic tests, CI, and Docker support.
-- **SentinelNet** — Scapy-based network monitoring and scan detection with structured alert logging, a Streamlit SOC dashboard, 17 tests, and two-version CI.
-- **Phishing Email Detector** — Offline, explainable rule-based phishing analysis with a reusable Python engine, CLI, Tkinter interface, and 10-test quality suite.
-- **FirewallGuard** — Explainable JSON and iptables-save firewall auditing with exposure, duplicate, shadowing, and policy checks; standards references, dashboard exports, Docker, CI, 44 tests, and 91% measured coverage.
+| Project | Focus | Engineering evidence |
+|---|---|---|
+| [SentinelX](https://github.com/darshnoor30/SentinelX) | Flagship · Evidence-first security investigation | FastAPI and Next.js workbench with evidence provenance, competing hypotheses, detection regression, statistical ML experiments and reviewed model lifecycle. Repository reports 249 backend tests, 15 browser workflows and 62,403 real-log source units processed. Independent detection benchmarking and public deployment acceptance remain open. |
+| [SentinelScan](https://github.com/darshnoor30/SentinelScan) | Applied ML · Phishing intelligence | React and FastAPI URL analysis with 31 engineered features, Random Forest, threat intelligence and explainable risk scoring. Dataset-specific evaluation is not a real-world accuracy guarantee. |
+| [Vajra-Sentinel](https://github.com/darshnoor30/Vajra-Sentinel) | Detection engineering · Safe response | Suricata EVE normalization, hybrid detection, incident correlation and reversible containment with dry-run default. Model-only alerts cannot authorize blocking. |
+| [AegisScan](https://github.com/darshnoor30/AegisScan) | Attack-surface management | Authorized asynchronous TCP discovery, evidence-ranked service identification, baseline drift and structured reports. |
+| [FirewallGuard](https://github.com/darshnoor30/FirewallGuard) | Configuration assurance | JSON and iptables-save auditing, evidence-backed findings, conservative shadowing checks and report exports. |
+| [SentinelNet](https://github.com/darshnoor30/SentinelNet) | Network monitoring | Scapy packet metadata, rolling-window detections, analyst dashboard and synthetic demo. |
+| [phishing-email-detector](https://github.com/darshnoor30/phishing-email-detector) | Security fundamentals | Offline rule-based email analysis with CLI and Tkinter interfaces. |
 
 ## Site structure
 
