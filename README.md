@@ -1,25 +1,25 @@
 # Darshnoor Kaur — Cybersecurity Portfolio
 
-Personal GitHub Pages portfolio highlighting practical security engineering work across firewall auditing, phishing detection, network monitoring, threat intelligence, security analytics, and cloud fundamentals.
+[Portfolio](https://darshnoor30.github.io/) · [Interactive agent authorization lab](https://darshnoor30.github.io/TrustGuard-AI/) · [Public résumé](https://darshnoor30.github.io/Darshnoor_Kaur_Resume.pdf)
 
 ## Featured projects
 
 | Project | Focus | Engineering evidence |
 |---|---|---|
-| [SentinelX](https://github.com/darshnoor30/SentinelX) | Flagship · Evidence-first security investigation | FastAPI and Next.js workbench with evidence provenance, competing hypotheses, detection regression, statistical ML experiments and reviewed model lifecycle. Repository reports 249 backend tests, 15 browser workflows and 62,403 real-log source units processed. Independent detection benchmarking and public deployment acceptance remain open. |
-| [SentinelScan](https://github.com/darshnoor30/SentinelScan) | Applied ML · Phishing intelligence | React and FastAPI URL analysis with 31 engineered features, Random Forest, threat intelligence and explainable risk scoring. Dataset-specific evaluation is not a real-world accuracy guarantee. |
-| [Vajra-Sentinel](https://github.com/darshnoor30/Vajra-Sentinel) | Detection engineering · Safe response | Suricata EVE normalization, hybrid detection, incident correlation and reversible containment with dry-run default. Model-only alerts cannot authorize blocking. |
-| [AegisScan](https://github.com/darshnoor30/AegisScan) | Attack-surface management | Authorized asynchronous TCP discovery, evidence-ranked service identification, baseline drift and structured reports. |
-| [FirewallGuard](https://github.com/darshnoor30/FirewallGuard) | Configuration assurance | JSON and iptables-save auditing, evidence-backed findings, conservative shadowing checks and report exports. |
-| [SentinelNet](https://github.com/darshnoor30/SentinelNet) | Network monitoring | Scapy packet metadata, rolling-window detections, analyst dashboard and synthetic demo. |
-| [phishing-email-detector](https://github.com/darshnoor30/phishing-email-detector) | Security fundamentals | Offline rule-based email analysis with CLI and Tkinter interfaces. |
+| [TrustGuard AI](https://github.com/darshnoor30/TrustGuard-AI) | AI agent authorization | Checked 120 combinations of permissions and proposed plans. Retrying each request with the same ID caused zero extra tool dispatches. [Interactive lab](https://darshnoor30.github.io/TrustGuard-AI/) · [218 Python tests](https://github.com/darshnoor30/TrustGuard-AI/actions/runs/51816138324) |
+| [SentinelX](https://github.com/darshnoor30/SentinelX) | Security investigation | Traced findings to their source records. Of 62,403 records across five datasets, 60,946 were accepted and 1,457 retained a rejection reason. [249 backend tests and 15 browser workflows](https://github.com/darshnoor30/SentinelX/blob/main/docs/HOSTED_VALIDATION.md) |
+| [Vajra Sentinel](https://github.com/darshnoor30/Vajra-Sentinel) | Incident response | Correlated Suricata alerts and added time-limited nftables blocks. A model alert alone cannot authorize containment. Verified with 38 tests and 90.4% coverage. |
+| [FirewallGuard](https://github.com/darshnoor30/FirewallGuard) | Firewall policy auditing | Checked JSON and iptables-save rules for exposed services, duplicate rules and shadowing. Added 44 tests with 91% line coverage across audit, alignment and reporting modules. |
+
+More projects · [SentinelScan](https://github.com/darshnoor30/SentinelScan) · [AegisScan](https://github.com/darshnoor30/AegisScan) · [SentinelNet](https://github.com/darshnoor30/SentinelNet) · [Phishing Email Detector](https://github.com/darshnoor30/phishing-email-detector)
 
 ## Site structure
 
 - `index.html` — semantic content and project case studies
 - `styles.css` — responsive layout, accessible states, and visual system
 - `script.js` — navigation, progressive reveal, and reduced-motion-aware canvas effect
-- `Darshnoor_Kaur_Resume.pdf` — public résumé
+- `Darshnoor_Kaur_Resume.pdf` — current public résumé
+- `resume.tex` — historical template, separate from the current PDF
 
 ## Local preview
 
